@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-12 14:08:13",
+  "jsonl_path": "/Users/sila.yildiz/Desktop/flo_snap_model/ayakkabilar.jsonl",
+  "images_root": "/Users/sila.yildiz/Desktop/flo_snap_model/ayakkabi_resimleri",
+  "jsonl_total_lines": 1302,
+  "unique_products_written": 1186,
+  "products_with_zero_images": 1,
+  "missing_product_dirs": 1,
+  "enriched_jsonl_path": "/Users/sila.yildiz/Desktop/flo_snap_model/catalog_enriched.jsonl"
+}
